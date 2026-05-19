@@ -1,0 +1,17 @@
+# ========================
+# UNITY GENERATED FILES
+# ========================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Package cache (VERY IMPORTANT)
+Library/PackageCache/
+
+# OS files
+.DS_Store
+Thumbs.db
